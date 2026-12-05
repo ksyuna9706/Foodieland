@@ -13,16 +13,16 @@ function Recipe() {
     }, [id]);
 
     const [recipe, setRecipe] = useState({});
-    
+
 
     const navigate = useNavigate();
     let goBack = () => navigate(-1);
     return (
         <div className="wrap">
-            <button className="btn" onClick={goBack}>Go Back</button>
+            <button className="btnCategory" onClick={goBack}>Go Back</button>
 
             {
-                !recipe.idMeal ? <Preloader />: (
+                !recipe.idMeal ? <Preloader /> : (
                     <div className="recipe">
                         <img src={recipe.strMealThumb} alt={recipe.strMeal} />
                         <h1>{recipe.strMeal}</h1>
@@ -37,40 +37,26 @@ function Recipe() {
                                 </tr>
                             </thead>
                             <tbody>
-                                {
-                                    Object.keys(recipe).map(key => {
-                                        if (key.includes("Ingredient") && recipe[key]) {
-                                            return (
-                                                <tr>
-                                                    <td >{recipe[key]}</td>
-                                                    <td >{recipe[`strMeasure${key.slice(13)}`]}</td>
-                                                </tr>
-                                            )
-                                        }
-                                    })
-                                }
+                                {Object.keys(recipe).map(key =>
+                                    key.includes("Ingredient") && recipe[key] ? (
+                                        <tr>
+                                            <td>{recipe[key]}</td>
+                                            <td>{recipe[`strMeasure${key.slice(13)}`]}</td>
+                                        </tr>
+                                    ) : null
+                                )}
                             </tbody>
                         </table>
-                    
-                        
-                         {
-                            recipe.strYoutube ? (
-                                <div>
-                                    <h4>Video Recipe</h4>
-                                    <div className="video-wrap">
-                                        <iframe src={`https://www.youtube.com/embed/${recipe.strYoutube.slice(-11)}`} allowFullScreen/>
-                                         </div>
-                                
-                                </div>
-                            ) : null
-                        } 
+
+
                       
-                        
+
+
                     </div>
                 )
 
             }
-            <button className="btn" onClick={goBack}>Go Back</button>
+            <button className="btnCategory" onClick={goBack}>Go Back</button>
         </div>
     )
 }

@@ -1,7 +1,7 @@
 .header{
 color: rgb(60, 12, 12);
     padding: 20px;
-    margin-bottom: 40px;
+    
   
 }
 .header .wrap{
@@ -38,3 +38,5 @@ color: rgb(60, 12, 12);
     text-decoration: none;
 
 }
+
+

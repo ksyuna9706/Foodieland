@@ -1,5 +1,74 @@
 .blockCheck img{
     filter:contrast(1.1) brightness(1.05);
-    margin: 30px;
+margin: 0px 25px;
     
+}
+
+.checkOut1 a{
+text-decoration: none;
+color: black;
+}
+.checkOut1 a:hover{
+    text-decoration: underline;
+}
+
+.checkOut{
+    background: linear-gradient(180.00deg, rgba(231, 249, 253, 0) 0%,rgba(231, 249, 253, 1) 100%);
+    margin-left: 80px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 160px;
+     }
+.checkOut h1{
+color: rgba(0, 0, 0, 1);
+font-family: "Inter";
+font-style: Semi Bold;
+font-size: 48px;
+font-weight: 600;
+line-height: 58px;
+letter-spacing: -4%;
+padding-bottom: 24px;
+}
+.checkOut p{
+    color: rgba(0, 0, 0, 0.6);
+
+font-family: "Inter";
+font-style: Regular;
+font-size: 16px;
+font-weight: 400;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+}
+.blockCheck{
+    margin-top: 80px;
+}
+.checkInst{
+    border-radius: 16px;
+background: rgba(0, 0, 0, 1);
+margin-top: 80px;
+margin-bottom: 80px;
+
+}
+.checkInst a{
+    color: rgba(255, 255, 255, 1);
+font-family: "Inter";
+font-style: Semi Bold;
+font-size: 14px;
+font-weight: 600;
+line-height: 17px;
+letter-spacing: -2%;
+text-align: left;
+text-decoration: none;
+padding:20px 32px;
+display: block;
+}
+.checkInst a:hover{
+    text-decoration: underline;
+}
+
+.checkInst img{
+    width: 22px;
+    margin-left: 17px;
 }

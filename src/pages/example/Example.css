@@ -37,6 +37,7 @@ margin-top: 24px;
     border-radius: 30px;
 background: linear-gradient(180.00deg, rgba(231, 249, 253, 0) 0%,rgba(231, 249, 253, 1) 100%);
 padding: 16px;
+padding-bottom: 30px;
 }
 .recipeExapmle{
     display: flex;
@@ -54,21 +55,43 @@ margin-top: 96px;
 }
 .health img{
 width: 400px;
-height: 434px;
+height: 420px;
 margin-left: 20px;
+margin-top: 40px;
+border-radius: 30px;
+/* margin: 20px; */
 }
-.blockExample img{
+/* .blockExample img{
     margin-bottom: 24px;
-}
-.blockExample h3{
+} */
+.blockExample a{
     color: rgba(0, 0, 0, 1);
 
 font-family: "Inter";
-font-style: Semi Bold;
 font-size: 24px;
 font-weight: 600;
 line-height: 32px;
 letter-spacing: -4%;
-text-align: left;
 margin-bottom: 27px;
+text-decoration: none;
+display: block;
+margin-top: 24px;
+}
+.blockExample a:hover{
+text-decoration: underline;
+}
+
+.blockExample h3{
+    text-align: left;
+    font-weight: bold;
+}
+.ch a{
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 17px;
+    letter-spacing: -2%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }

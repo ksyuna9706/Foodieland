@@ -4,9 +4,12 @@
     background-position: center;
     background-repeat: no-repeat;
     max-width: 100%;
-    /* height: 442px; */
-    padding: 80px 347px 80px 345px ;
+      padding: 80px 347px 80px 345px ;
     margin-top: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 160px;
   
 }
 .form h1{
@@ -17,10 +20,9 @@ font-size: 48px;
 font-weight: 600;
 line-height: 58px;
 letter-spacing: -4%;
-margin: 0;
 margin-right: 10px;
 text-align: left;
-
+margin-bottom: 24px;
 }
 
 .form p{
@@ -43,6 +45,7 @@ background: rgba(255, 255, 255, 1);
 /* Rectangle 18 */
 width: 480px;
 height: 80px;
+border: none;
 
 }
 .form1{
@@ -51,13 +54,16 @@ height: 80px;
 
 .form button{
     position: absolute;
-    border-radius: 16px;
+    border-radius: 24px;
 background: rgba(0, 0, 0, 1);
 
 padding: 21px 46px 22px 47px;
 color: aliceblue;
 text-align: center;
-top: 10px;
+top: 4px;
 left: 310px;
 
+}
+.form button:hover{
+    text-decoration: underline;
 }

@@ -1,4 +1,7 @@
 import "./Form.css";
+import { Link } from "react-router-dom";
+
+
 
 function Form(){
     return(
@@ -8,8 +11,8 @@ function Form(){
             <p>Imagine your daily dose of digital bills and endless notifications being interrupted by something truly mouthwatering — that is the promise of deliciousness delivered straight to your inbox.</p>
             <div className="form1">
                <form >
-              <input type="text" placeholder="Your email address..." />
-              <button>Subscribe</button>
+              <input type="text" placeholder="  Your email address..." />
+             <Link to='/contacts'><button>Subscribe</button></Link> 
             </form>  
             </div>
            

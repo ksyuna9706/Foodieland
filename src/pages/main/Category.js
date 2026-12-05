@@ -18,12 +18,12 @@ getFilteredCategory(name).then(data=>setMeals(data.meals))
     
     return(
        <div className="wrap">
-<button className="btn" onClick={goBack}>Go Back</button>
+<button className="btnCategory" onClick={goBack}>Go Back</button>
 
 {
     !meals.length?<Preloader />:<MealList  meals={meals}/>
 }
-<button className="btn" onClick={goBack}>Go Back</button>
+<button className="btnCategory" onClick={goBack}>Go Back</button>
        </div>
     )
 }

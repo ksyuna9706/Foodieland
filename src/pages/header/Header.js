@@ -10,21 +10,20 @@ function Header() {
             <div className="logo"><Link to="/">Foodieland</Link></div>
             <div className="right">
                 <ul>
-                    
-                     <li><Link to="/recipes">Recipes</Link></li>
-                     <li><Link to="/blog">Blog</Link></li>
-                    <li><Link to="/about">About</Link></li>
+
+                    <li><Link to="/recipes">Recipes</Link></li>
+                    <li><Link to="/blog">Blog</Link></li>
                     <li><Link to="/contacts">Contacts</Link></li>
                 </ul>
                 <div className="social">
-                 <Link to="/contacts"><img src={fb} alt="" /></Link>
-                <Link to="/contacts"><img src={tw} alt="" /></Link>
-                <Link to="/contacts"><img src={inst} alt="" /></Link>   
+                  <Link to="http://facebook.fr"><img src={fb} alt="" /></Link>
+                    <Link to="https://x.com"><img src={tw} alt="" /></Link>
+                    <Link to="http://instagram.com/"><img src={inst} alt="" /></Link>
                 </div>
-                 </div>
-           
-        </div> 
-        <hr  className='wrap' style={{marginTop:'45px'}}/>
+            </div>
+
+        </div>
+        <hr className='wrap' style={{ marginTop: '45px' }} />
     </div>
 }
 

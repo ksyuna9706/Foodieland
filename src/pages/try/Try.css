@@ -1,11 +1,44 @@
+.try{
+    padding-left: 80px;
+}
+
+.tryTitle{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tryTitle h1{
+color: rgba(0, 0, 0, 1);
+font-family: "Inter";
+font-style: Semi Bold;
+font-size: 48px;
+font-weight: 600;
+line-height: 58px;
+letter-spacing: -4%;
+text-align: left;
+display: block;
+
+}
+.tryTitle p{
+   color: rgba(0, 0, 0, 0.6);
+
+font-family: "Inter";
+font-style: Regular;
+font-size: 16px;
+font-weight: 400;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: left; 
+}
+
 .tryBlocks{
     display: flex;
     flex-wrap: wrap;
+   justify-content: space-between;
+    box-sizing: border-box;
 }
-.tryBlock{
-    width: 290px;
-    margin: 30px;
-}
+
 
 .tryBlocks h1{
     color: rgba(0, 0, 0, 1);
@@ -17,4 +50,47 @@ font-weight: 600;
 line-height: 26px;
 letter-spacing: -4%;
 text-align: left;
+}
+.tryTime{
+    display: flex;
+   
+}
+
+.tryBlock{
+    margin-top: 45px;
+}
+.ch1, .time1{
+
+width: 139px;
+height: 40px;
+border-radius: 30px;
+color: rgba(0, 0, 0, 0.6);
+
+font-family: "Inter";
+font-style: Medium;
+font-size: 14px;
+font-weight: bold;
+line-height: 17px;
+letter-spacing: -2%;
+display: flex;
+align-items: center;
+
+}
+.tryBlock h1{
+    display: block;
+    margin-top: 10px;
+}
+.tryBlock a{
+    text-decoration: none;
+    color: gray;
+  
+}
+
+.tryBlock a:hover{
+    text-decoration: underline;
+}
+.tryBlock:hover{
+    border: 3px solid silver;
+    padding: 20px;
+    border-radius: 20px;
 }

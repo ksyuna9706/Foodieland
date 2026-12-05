@@ -1,16 +1,16 @@
 .card{
-    flex-basis: 400px;
+    flex-basis: 320px;
     box-shadow: 0 0 6px 2px silver;
     margin: 10px;
     box-sizing: border-box;
     padding: 20px 20px 40px;
-    border-radius: 20px;
+    border-radius: 50px;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background: linear-gradient(45deg, #dce8eb,#fff);
-    
+    background: linear-gradient(45deg, #c4c2c8,#fff);
+    align-items: center;
 }
 
 .card h2{
@@ -18,10 +18,11 @@
     margin: 0;
     margin-top: 10px;
     margin-bottom: 20px;
+    font-size: 20px;
 }
 
 .card img{
-    width: 368px;
+    width: 250px;
     filter: contrast(1);
     border: 2px solid silver;
     border-radius: 20px;
@@ -34,6 +35,7 @@
 }
 
 .card-action a{
+    font-size: 20px;
     background: #a1aab0;
     color: white;
     padding: 10px 20px 12px;
@@ -43,12 +45,14 @@
     font-family:Arial, Helvetica, sans-serif;
     display: block;
     margin-top: 10px;
+    text-align: center;
 
     
 }
 
 .card-action a:hover{
+    font-weight: bold;
     background: #fff;
-    color: #a1aab0;
+    color: #1a1b1c;
     border:2px solid black;
 }

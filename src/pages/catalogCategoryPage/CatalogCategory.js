@@ -1,7 +1,7 @@
 import './CatalogCategory.css';
 import bf from './image 25.webp';
 import vegan from './image 20.webp';
-import beef from './image 24.webp';
+import beef from './image 21.webp';
 import desert from './image 22.webp';
 import Miscellaneous from './image 23.webp';
 import shrimp from './shrimp-emoji-clipart-md.png';
@@ -17,28 +17,38 @@ function CatalogCategory(){
             
             <div className="catalog">
 <div className="Breakfast">
+    <Link to='category/Dessert'>
 <img src={bf} alt="" />
-<h3>Breakfast</h3>
+<h3>Breakfast</h3></Link>
 </div>
+
 <div className="Vegan">
+    <Link to='category/Vegan'>
 <img src={vegan} alt="" />
-<h3>Vegan</h3>
+<h3>Vegan</h3></Link>
 </div>
 <div className="Beef">
+    <Link to='category/Beef'>
 <img src={beef} alt="" />
-<h3>Beef</h3>
+<h3>Beef</h3></Link>
 </div>
+
 <div className="Dessert">
+    <Link to='category/Dessert'>
 <img src={desert} alt="" />
-<h3>Dessert</h3>
+<h3>Dessert</h3></Link>
 </div>
+
 <div className="Miscellaneous">
+    <Link to='category/Miscellaneous'>
 <img src={Miscellaneous} alt="" />
-<h3>Miscellaneous</h3>
+<h3>Miscellaneous</h3></Link>
 </div>
+
 <div className="Shrimp">
+    <Link to='/category/Seafood'>
 <img src={shrimp} alt="" />
-<h3>Shrimp</h3>
+<h3>Seafood</h3></Link>
 </div>
 </div>
 

@@ -11,6 +11,7 @@ import BlogArticle from "./pages/blogArticle/BlogArticle";
 import CrochetPage from "./pages/blogArticle/CrocketPage/CrochetPage";
 import VegRecipes from "./pages/blogArticle/VegRec/VegRecipes";
 import BecomeChef from "./pages/blogArticle/becomeChef/BecomeChef";
+import Conditions from "./pages/main/Conditions";
 
 function App() {
   const text = {
@@ -32,6 +33,7 @@ function App() {
           <Route path="crochet" element={<CrochetPage />} />
           <Route path="vegRec" element={<VegRecipes />} />
           <Route path="chef" element={<BecomeChef />} />
+          <Route path="conditions" element={<Conditions />} />
 
      
 

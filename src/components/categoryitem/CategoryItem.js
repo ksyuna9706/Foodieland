@@ -3,15 +3,14 @@ import { Link } from "react-router-dom";
 
 function CategoryItem({
     strCategory,
-    strCategoryThumb,
-    strCategoryDescription}){
+    strCategoryThumb}){
     return(
-        <div className="card">
+        <div className="card" style={{borderRadius:'20px'}}>
            
             <img src={strCategoryThumb} alt={strCategory} />
             <h2>{strCategory}</h2>
             
-            {/* <p>{strCategoryDescription.slice(0,80)}...</p> */}
+          
             <div className="card-action">
                 <Link to={`/category/${strCategory}`}>Watch Category</Link>
                 </div>

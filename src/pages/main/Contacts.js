@@ -1,6 +1,8 @@
 import cont from './Group 13936.webp'
 
 import './Contacts.css';
+import { Link } from 'react-router-dom';
+
 
 
 function Contacts() {
@@ -12,60 +14,60 @@ function Contacts() {
             <div className="form-contact" style={{ marginTop: '72px' }}>
                 <img src={cont} alt="" />
 
-                <form class="row g-3 needs-validation" novalidate>
-                    <div class="col-md-4">
-                        <label for="validationCustom01" class="form-label">Name</label>
-                        <input type="text" class="form-control" id="validationCustom01" value="Mark" required />
-                        <div class="valid-feedback">
+                <form className="row g-3 needs-validation" noValidate>
+                    <div className="col-md-4">
+                        <label htmlFor="validationCustom01" className="form-label">Name</label>
+                        <input type="text" className="form-control" id="validationCustom01"  required />
+                        <div className="valid-feedback">
                             Looks good!
                         </div>
                     </div>
-                    <div class="col-md-4">
-                        <label for="validationCustom02" className="form-label">Last name</label>
-                        <input type="text" class="form-control" id="validationCustom02" value="Otto" required />
-                        <div class="valid-feedback">
+                    <div className="col-md-4">
+                        <label htmlFor="validationCustom02" className="form-label">Last name</label>
+                        <input type="text" className="form-control" id="validationCustom02"  required />
+                        <div className="valid-feedback">
                             Looks good!
                         </div>
                     </div>
 
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" className="form-label">Email address</label>
+                    <div className="mb-3">
+                        <label htmlFor="exampleInputEmail1" className="form-label">Email address</label>
                         <input type="email" className="form-control" style={{ width: '680px' }} />
                         <div id="emailHelp" className="form-text">We'll never share your email with anyone else.</div>
                     </div>
-                    <div class="col-md-3">
-                        <label for="validationCustom04" class="form-label">Enquiry type</label>
-                        <select class="form-select" id="validationCustom04" required style={{ width: '680px' }}>
-                            <option selected disabled value="">Choose...</option>
-                            <option>general</option>
-                            <option>advertising</option>
-                            <option>partnership</option>
-                            <option>support</option>
-                            <option>career</option>
-                            <option>press</option>
+                    <div className="col-md-3">
+                        <label htmlFor="validationCustom04" className="form-label">Enquiry type</label>
+                        <select className="form-select" id="validationCustom04" required style={{ width: '680px' }}>
+                            <option disabled value="">Choose</option>
+                            <option>General</option>
+                            <option>Advertising</option>
+                            <option>Partnership</option>
+                            <option>Support</option>
+                            <option>Career</option>
+                            <option>Press</option>
                         </select>
-                        <div class="invalid-feedback">
+                        <div className="invalid-feedback">
                             Please select a valid state.
                         </div>
                     </div>
-                    <div class="mb-3">
-                        <label for="exampleFormControlTextarea1" class="form-label">Your Message</label>
-                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="2" style={{ width: '680px' }}></textarea>
+                    <div className="mb-3">
+                        <label htmlFor="exampleFormControlTextarea1" className="form-label">Your Message</label>
+                        <textarea className="form-control" id="exampleFormControlTextarea1" rows="2" style={{ width: '680px' }}></textarea>
                     </div>
-                    <div class="col-12">
-                        <div class="form-check">
-                            <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required />
-                            <label class="form-check-label" for="invalidCheck">
-                                Agree to terms and conditions
+                    <div className="col-12">
+                        <div className="form-check">
+                            <input className="form-check-input" type="checkbox" value="" id="invalidCheck" required />
+                            <label className="form-check-label" htmlFor="invalidCheck">
+                                Agree to terms and  <Link to='/conditions'>conditions</Link>
                             </label>
-                            <div class="invalid-feedback">
+                            <div className="invalid-feedback">
                                 You must agree before submitting.
                             </div>
                         </div>
                     </div>
 
-                    <div class="col-12">
-                        <button class="btn btn-primary" type="submit">Submit form</button>
+                    <div className="col-12">
+                        <button className="btn btn-primary" type="submit">Submit form</button>
                     </div>
 
                 </form>

@@ -29,18 +29,18 @@ function Recipe() {
                         <div>Category: <h5>{recipe.strCategory}</h5> </div>
                         {recipe.strArea ? <div>Area: <h5>{recipe.strArea}</h5></div> : null}
                         <p>{recipe.strInstructions}</p>
-                        <table className="table" >
-                            <thead>
-                                <tr >
-                                    <th>Ingredient</th>
-                                    <th>Measure</th>
+                        <table className="table"  >
+                            <thead >
+                                <tr  >
+                                    <th style={{background:'lightgray',borderTopLeftRadius:'10px',borderBottomLeftRadius:'10px'}}>Ingredient</th>
+                                    <th style={{background:'lightgray',borderBottomRightRadius:'10px',borderTopRightRadius:'10px'}}>Measure</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 {Object.keys(recipe).map(key =>
                                     key.includes("Ingredient") && recipe[key] ? (
-                                        <tr>
-                                            <td>{recipe[key]}</td>
+                                        <tr key={recipe[key]}>
+                                            <td >{recipe[key]}</td>
                                             <td>{recipe[`strMeasure${key.slice(13)}`]}</td>
                                         </tr>
                                     ) : null

@@ -16,7 +16,7 @@ function Header() {
                     <li><Link to="/contacts">Contacts</Link></li>
                 </ul>
                 <div className="social">
-                  <Link to="http://facebook.fr"><img src={fb} alt="" /></Link>
+                    <Link to="http://facebook.fr"><img src={fb} alt="" /></Link>
                     <Link to="https://x.com"><img src={tw} alt="" /></Link>
                     <Link to="http://instagram.com/"><img src={inst} alt="" /></Link>
                 </div>

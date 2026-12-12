@@ -11,7 +11,7 @@ function Form(){
             <p>Imagine your daily dose of digital bills and endless notifications being interrupted by something truly mouthwatering — that is the promise of deliciousness delivered straight to your inbox.</p>
             <div className="form1">
                <form >
-              <input type="text" placeholder="  Your email address..." />
+              <input type="text" placeholder="Your email address..."  style={{paddingLeft:'50px'}}/>
              <Link to='/contacts'><button>Subscribe</button></Link> 
             </form>  
             </div>

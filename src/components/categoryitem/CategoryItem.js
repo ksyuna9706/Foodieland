@@ -5,13 +5,14 @@ function CategoryItem({
     strCategory,
     strCategoryThumb}){
     return(
-        <div className="card" style={{borderRadius:'20px'}}>
+        <div className="card" style={{borderRadius:'20px',width:'18rem'}}>
            
-            <img src={strCategoryThumb} alt={strCategory} />
-            <h2>{strCategory}</h2>
+            <img src={strCategoryThumb} alt={strCategory} className="card-img-top" />
+            
             
           
-            <div className="card-action">
+            <div className="card-action card-body">
+                <h2 className="card-title">{strCategory}</h2>
                 <Link to={`/category/${strCategory}`}>Watch Category</Link>
                 </div>
         </div>

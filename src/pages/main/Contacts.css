@@ -1,7 +1,9 @@
 .form-contact{
     display: flex;
     flex-direction: row;
+    align-items: center;
 }
+
 
 .form-contact img{
     margin-right: 20px;

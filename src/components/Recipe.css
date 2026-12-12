@@ -1,40 +1,89 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+.recipesTags{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
 .recipe img {
     max-width: 100%;
     display: block;
     margin: 0 auto;
 }
 
+.recipe h1{
+    font-size: 50px;
+    font-style: italic;
+    font-weight: bold;
+}
 .recipe h5 {
     display: inline;
 }
+.recipe-info{
 
-.recipe {
-    padding: 20px;
+    border-radius: 10px;
+}
+.recipe-info p{
+font-family: 'Inter';
+font-size: 20px;
+margin-bottom: 30px;
 }
 
-.table {
+.recipe {
+    font-family: 'Inter';
+    padding: 20px;
+    font-family: 'Inter';
+   
+}
+
+.category-info{
+    background: linear-gradient(to right, #ffffff, silver);
+
+    padding: 20px 40px;
+    border-radius: 20px ;
+}
+.recipeCountry{
+      background: linear-gradient(to right, #ffffff, silver);
+
+    padding: 20px 40px;
+    border-radius: 20px;
+
+}
+
+.tableIngred {
     
     text-align: center;
     margin: 0 auto;
-    border-radius: 5px;
-    width: 100%; 
+    border-radius: 20px;
+   width: 400px;
+    margin-top: 20px;
+    background: linear-gradient(to bottom,#ffff,silver);
+     font-size: 18px;
     
     
 }
-.table th, .table td{
+.tableIngred td{
 
-    border-bottom: 1px solid rgb(108, 107, 107);
+    /* border-bottom: 1px solid silver; */
+    border-radius: 10px;
     padding: 10px 0;
     text-align: center;
+   
   
 }
 
 .recipe img{
-border-radius: 10px;
+border-radius: 30px;
 margin-bottom: 20px;
+width: 50%;
 }
-.recipe div{
-    display: block;
-    margin-bottom: 10px;
+.recipeIngredient{
+    display: flex;
+    margin-top: 40px;
+    margin-bottom: 50px;
+    align-items: flex-start;
 }
 

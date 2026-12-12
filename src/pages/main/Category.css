@@ -1,5 +1,11 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&display=swap');
+
+
+
 .btnCategory{
-    background: #a1aab0;;
+    /* background: #a1aab0; */
+    background: black;
     color: white;
     display: block;
      cursor: pointer;
@@ -7,12 +13,14 @@
     border-radius: 6px;
     border: 0;
     font-weight: bold;
+    font-family: 'Inter';
 }
 .btnCategory:hover{
     font-weight: bold;
     background: #fff;
     color: #1a1b1c;
     border:2px solid black;
+    text-decoration: underline;
 }
 .paginationCategory{
     display: flex;
@@ -23,4 +31,26 @@
 .paginationCategory button{
     border-radius: 10px;
     padding: 10px 25px;
+    color: rgba(0, 0, 0, 1);
+
+font-family: "Inter";
+font-style: Bold;
+font-size: 18px;
+font-weight: 700;
+line-height: 22px;
+letter-spacing: -2%;
+text-align: center;
+border: 1px solid rgba(0, 0, 0, 0.1);
+border-radius: 16px;
+background: rgba(255, 255, 255, 1);
+}
+.paginationCategory button:hover{
+    text-decoration: underline;
+}
+
+.mealCategory h1{
+    font-family: 'Lobster';
+    font-size: 60px;
+margin-bottom: 50px;
+margin-top: 30px;
 }

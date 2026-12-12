@@ -8,12 +8,15 @@ import "./Category.css";
 
 
 function Category() {
+  
+    
     const { name } = useParams();
     const [meals, setMeals] = useState([]);
     const [page, setPage] = useState(1);
     const perPage = 8;
     const navigate = useNavigate();
 
+   
     let goBack = () => navigate(-1);
     useEffect(() => {
         getFilteredCategory(name).then(data => setMeals(data.meals))
@@ -38,6 +41,7 @@ function Category() {
 
     return (
         <div className="wrap">
+            
             <button className="btnCategory" onClick={goBack} style={{ marginBottom: '20px', marginLeft: '20px' }}>Go Back</button>
 
             <div style={{ display: "flex", gap: 6, alignItems: "center" }} className="paginationCategory">
@@ -48,7 +52,7 @@ function Category() {
 
                 {pages.map((p) => (
                     <button key={p} onClick={() => setPage(p)}
-                        style={{ fontWeight: p === page ? "bold" : "normal" }}>{p}</button>
+                        style={{ fontWeight: p === page ? "bold" : "normal", background: p === page ? "black" : "white", color: p === page ? "white" : "black", textDecoration: p === page ? "underline" : "none" }}>{p}</button>
                 ))}
 
                 {end < totalPages - 1 && <span>…</span>}
@@ -56,9 +60,14 @@ function Category() {
 
                 <button disabled={page === totalPages} onClick={() => setPage(page + 1)}>Next</button>
             </div>
+          
 
             {
-                !meals.length ? <Preloader /> : <MealList meals={pageMeals} />
+                !meals.length ?(<Preloader />)  : (
+                    <div className="mealCategory">
+                    <h1 className="card-title">{name}</h1> 
+                     <MealList meals={pageMeals} />
+                    </div>)
             }
             <button className="btnCategory" onClick={goBack}>Go Back</button>
         </div>

@@ -4,22 +4,25 @@
     display: block;
     text-align: center;
     font-weight: bold;
+    margin-top: 20px;
 
 }
 
 
 .footer-block {
     color: rgb(60, 12, 12);
-    padding: 20px;
+    padding-top: 20px;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
 
 }
 
-.footer.wrap {
+.footer .wrap {
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
-    align-items: center;
+      margin: 0 auto;
+      margin-top: 40px;
 }
 
 .logo {

@@ -17,8 +17,8 @@ function BlogArticle() {
     return (
         <div className="blog-article wrap">
 
-            <h1 style={{ fontSize: "85px",marginBottom:'10px' }} >Blog & Article</h1>
-            <h3>Find Your Recipe </h3>
+            <h1 style={{ fontSize: "85px",marginBottom:'24px' }} >Blog & Article</h1>
+            <h3>Find Your Recipe. Learn something new every week. </h3>
             <div className="food-article">
                 <div className="food">
                     <div className="food-block-recipes">
@@ -36,7 +36,7 @@ function BlogArticle() {
                     <div className="food-block-recipes">
                         <img src={chef} alt="" />
                         <div className='food-block-recipes-info'>
-                        <Link to='/Chef'>Full Guide to Becoming a Professional Chef</Link>
+                        <Link to='/chef'>Full Guide to Becoming a Professional Chef</Link>
                         <p>Becoming a professional chef is a path that combines craft, management, and continuous learning. Here is a detailed guide that will help you chart this course.</p></div>
                     </div>
                     <div className="food-block-recipes">

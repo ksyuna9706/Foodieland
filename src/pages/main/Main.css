@@ -14,20 +14,28 @@
  
 }
 
-.main h5{
+.main a{
+    text-decoration: none;
     color: black;
-    font-size: 30px;
-    background: silver;
+    font-size: 40px;
+   font-family: 'Inter';
     border-radius: 10px;
     opacity: 0.8;
+    color: #ffffff;
     
 }
+.main a:hover{
+    text-decoration: underline;
+    color: blanchedalmond;
+}
 .main p{
-    font-size: 20px;
+    font-size: 25px;
     color: black;
-   background: silver;
+   /* background: rgb(172, 217, 238); */
     border-radius: 10px;
     opacity: 0.8;
+    font-weight: bold;
+    color: #DBEDF1;
 }
 .main img{
     width: 100px;
@@ -110,4 +118,9 @@ margin-right: 10px;
     width: 50px;
     height: 50px;
     margin-right: 16px;
+}
+
+.main-info{
+   background: rgba(0,0,0,.5);
+   border-radius: 20px;
 }

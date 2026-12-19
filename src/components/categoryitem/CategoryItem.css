@@ -1,73 +1,131 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&display=swap');
 
-.card{
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+.card {
+    position: relative;
     flex-basis: 320px;
-    box-shadow: 0 0 6px 2px silver;
-    margin: 10px;
+
+    margin: 20px;
     box-sizing: border-box;
-    padding: 20px 20px 40px;
-    border-radius: 50px;
   
-    display: flex;
-    flex-direction: column;
     justify-content: space-between;
-    /* background: linear-gradient(45deg, #c4c2c8,#fff); */
-    align-items: center;
+    border-radius: 30px;
+    background: linear-gradient(180.00deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.05) 100%);
+    border: none !important;
 
 }
 
-.card h2{
-    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+.card:hover{
+    
+    top: 10px;
+}
+
+.card h2 {
     color: rgba(0, 0, 0, 1);
-
-font-family: "Lobster";
-font-style: Semi Bold;
-font-size: 18px;
-
-line-height: 26px;
-letter-spacing: -4%;
-text-align: left;
+    font-family: "Inter";
+    font-style: Semi Bold;
+    line-height: 26px;
+    letter-spacing: -4%;
+    text-align: center;
     margin: 0;
-    margin-top: 10px;
+    margin-top: 20px;
     margin-bottom: 20px;
-    font-size: 20px;
+    font-size: 22px;
 }
 
-.card img{
-    width: 250px;
+.card img {
+    width: 320px;
     filter: contrast(1);
-    border: 2px solid silver;
     border-radius: 20px;
 }
 
 
-.card p{
+.card p {
     margin-bottom: 30px;
 
 }
 
-.card-action a{
+
+.card-action a {
     font-size: 20px;
-    /* background: #a1aab0; */
-    background: black;
+    background: rgb(148, 142, 142);
     color: white;
     padding: 10px 20px 12px;
     border-radius: 6px;
     text-decoration: none;
-    /* font-weight: bold; */
-   font-family: "Inter";
+      font-family: "Inter";
     display: block;
     margin-top: 10px;
     text-align: center;
 
-    
+
 }
 
-.card-action a:hover{
+.card-action a:hover {
     font-weight: bold;
     background: #fff;
     color: #1a1b1c;
-    border:2px solid black;
+    border: 2px solid black;
+}
+
+.card-action h2 {
+    color: rgba(0, 0, 0, 1);
+
+    font-family: "Lobster";
+    font-size: 25px;
+
+    line-height: 26px;
+    letter-spacing: -4%;
+    text-align: center;
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.one p{
+    font-size: 20px;
+    margin: 20px;
+}
+.informDescr {
+    position: relative;
+    border: 1px solid silver;
+    border-radius: 1px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.informDescr {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 32px;
+  height: 32px;
+  background: #ffffff;
+  color: #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  z-index: 10;
+  cursor: pointer;
+}
+.info-modal {
+  position: absolute;
+  top: 40px;    
+  right: 0;
+  width: 500px;
+  padding: 12px 16px;
+  background: rgb(233, 230, 230);
+  
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  font-size: 14px;
+
 }

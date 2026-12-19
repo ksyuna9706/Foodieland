@@ -1,6 +1,6 @@
 function NotFound(){
     return(
-        <h2>Page Not Found</h2>
+        <h2>The page is under development.</h2>
     )
 }
 export default NotFound;

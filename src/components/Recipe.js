@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { useState, useEffect } from "react";
 import "./Recipe.css";
 import { getMealById } from "../api";
@@ -6,14 +6,17 @@ import Preloader from "./preloader/Preloader";
 import { useNavigate } from "react-router-dom";
 
 
+
 function Recipe() {
+  
     const { id } = useParams();
+    const [recipe, setRecipe] = useState({});
+    const navigate = useNavigate();
+    let goBack = () => navigate(-1)
     useEffect(() => {
         getMealById(id).then(data => setRecipe(data.meals[0]))
     }, [id]);
-    const [recipe, setRecipe] = useState({});
-    const navigate = useNavigate();
-    let goBack = () => navigate(-1);
+    ;
 
     return (
         <div className="wrap">
@@ -49,7 +52,7 @@ function Recipe() {
                         <div className="recipe-info">
 
                             <div className="recipesTags">
-                                <div className="category-info"># <h5>{recipe.strCategory}</h5></div>
+                                <div className="category-info"># <Link to={`/category/${recipe.strCategory}`} >{recipe.strCategory}</Link> </div>
                                 <div > {recipe.strArea ? <div className="recipeCountry"># <h5>{recipe.strArea}</h5></div> : null}</div></div>
 
                             <p>{recipe.strInstructions}</p>
@@ -62,7 +65,7 @@ function Recipe() {
                 )
 
             }
-            <button className="btnCategory" onClick={goBack}>Go Back</button>
+          
         </div>
     )
 }

@@ -17,7 +17,7 @@ function CatalogCategory() {
 
             <div className="catalog">
                 <div className="Breakfast catalog-block">
-                    <Link to='category/Dessert'>
+                    <Link to='category/Breakfast'>
                         <img src={bf} alt="" />
                         <h3>Breakfast</h3></Link>
                 </div>

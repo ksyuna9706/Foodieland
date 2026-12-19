@@ -23,7 +23,7 @@ function Try() {
                 <div className="tryBlocks">
                     <div className="tryBlock">
                         <img src={salad} alt="salad" style={{width:'290px'}} />
-                        <Link to='meal/53559'><h1>Baked brie with sorrel jam  </h1></Link>
+                        <Link to='/meal/53559'><h1>Baked brie with sorrel jam  </h1></Link>
                         
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>
@@ -31,7 +31,7 @@ function Try() {
                     </div>
                     <div className="tryBlock">
                         <img src={meat} alt="meat" style={{width:'290px'}} />
-                        <Link to='meal/53135'>
+                        <Link to='/meal/53135'>
                         <h1>Milanesa    </h1></Link>
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>
@@ -39,7 +39,7 @@ function Try() {
                     </div>
                     <div className="tryBlock">
                         <img src={rice} alt="rice" style={{width:'290px'}} />
-                        <Link to='meal/53309'>
+                        <Link to='/meal/53309'>
                         <h1>Cucumber & fennel salad </h1></Link>
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>
@@ -47,7 +47,7 @@ function Try() {
                     </div>
                     <div className="tryBlock">
                         <img src={taco} alt="taco" style={{width:'290px'}} />
-                        <Link to='meal/53217'>
+                        <Link to='/meal/53217'>
                         <h1>Shawarma chuck roast wrap   </h1></Link>
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>
@@ -55,7 +55,7 @@ function Try() {
                     </div>
                     <div className="tryBlock">
                         <img src={ChSalad} alt="ChSalad" style={{width:'290px'}}/>
-                        <Link to='meal/52945'>
+                        <Link to='/meal/52945'>
                         <h1>Kung Pao Chicken g</h1></Link>
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>
@@ -63,7 +63,7 @@ function Try() {
                     </div>
                     <div className="tryBlock">
                         <img src={sandwich} alt="sandwich" style={{width:'290px'}} />
-                        <Link to='meal/53076'>
+                        <Link to='/meal/53076'>
                         <h1>Bread omelette  </h1></Link>
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>
@@ -71,7 +71,7 @@ function Try() {
                     </div>
                     <div className="tryBlock">
                         <img src={vegan} alt="vegan" style={{width:'290px'}}/>
-                        <Link to='meal/53573'>
+                        <Link to='/meal/53573'>
                         <h1>Papaya salad </h1></Link>
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>
@@ -79,7 +79,7 @@ function Try() {
                     </div>
                     <div className="tryBlock">
                         <img src={ramen} alt="ramen" style={{width:'290px'}} />
-                        <Link to='meal/53466'>
+                        <Link to='/meal/53466'>
                         <h1>Belgian Waterzooi Chicken </h1></Link>
                         <div className="tryTime">
                         <div className="time1"><img src={timer} alt="" />30 minutes</div>

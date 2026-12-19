@@ -1,0 +1,13 @@
+.mealCountry{
+    border-radius: 10px;
+background: linear-gradient(to right,#ffff,silver);
+margin-right: 50px;
+margin-left: 50px;
+margin-bottom: 20px;
+
+}
+.mealCountry h2{
+    font-size: 18px !important;
+   margin: 0 !important;
+    text-align: center !important;
+}

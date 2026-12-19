@@ -1,13 +1,7 @@
 import "./Main.css";
-import timer from './Timer.webp';
-import kn from './ForkKnife.webp';
-import chicken from "./baked-chicken-wings-asian-style-tomatoes-sauce-plate 1.webp";
 import chef from './featured.webp';
-import CA from '../blogArticle/CA.webp';
-import john from './Ellipse 2.webp';
 import Chicken from './i.webp';
 import past from './i (1).webp';
-import React from 'react';
 import Carousel from 'react-bootstrap/Carousel';
 import { Link } from "react-router-dom";
 

@@ -1,52 +1,71 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 
-.recipesTags{
+.recipesTags {
     display: flex;
     justify-content: flex-end;
     margin-top: 20px;
     margin-bottom: 40px;
 }
+
 .recipe img {
     max-width: 100%;
     display: block;
     margin: 0 auto;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    width: 50%;
 }
 
-.recipe h1{
+.recipe h1 {
     font-size: 50px;
     font-style: italic;
     font-weight: bold;
+    margin-bottom: 100px;
 }
+
 .recipe h5 {
     display: inline;
+    text-decoration: none;
 }
-.recipe-info{
+.recipe a{
+    text-decoration: none;
+    display: inline;
+    font-size: 1.25rem;
+    color: black;
+}
+
+.recipe a:hover{
+    text-decoration: underline;
+    font-weight: bold;
+}
+.recipe-info {
 
     border-radius: 10px;
 }
-.recipe-info p{
-font-family: 'Inter';
-font-size: 20px;
-margin-bottom: 30px;
+
+.recipe-info p {
+    font-family: 'Inter';
+    font-size: 20px;
+    margin-bottom: 30px;
 }
 
 .recipe {
     font-family: 'Inter';
     padding: 20px;
-    font-family: 'Inter';
-   
+padding-top: 80px;
+
 }
 
-.category-info{
+.category-info {
     background: linear-gradient(to right, #ffffff, silver);
 
     padding: 20px 40px;
-    border-radius: 20px ;
+    border-radius: 20px;
 }
-.recipeCountry{
-      background: linear-gradient(to right, #ffffff, silver);
+
+.recipeCountry {
+    background: linear-gradient(to right, #ffffff, silver);
 
     padding: 20px 40px;
     border-radius: 20px;
@@ -54,36 +73,31 @@ margin-bottom: 30px;
 }
 
 .tableIngred {
-    
+
     text-align: center;
     margin: 0 auto;
     border-radius: 20px;
-   width: 400px;
+    width: 400px;
     margin-top: 20px;
-    background: linear-gradient(to bottom,#ffff,silver);
-     font-size: 18px;
-    
-    
-}
-.tableIngred td{
+    border-radius: 30px;
+    background: linear-gradient(180.00deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.05) 100%);
+      font-size: 18px;
 
-    /* border-bottom: 1px solid silver; */
+
+}
+
+.tableIngred td {
+
     border-radius: 10px;
     padding: 10px 0;
     text-align: center;
-   
-  
+
+
 }
 
-.recipe img{
-border-radius: 30px;
-margin-bottom: 20px;
-width: 50%;
-}
-.recipeIngredient{
+.recipeIngredient {
     display: flex;
     margin-top: 40px;
     margin-bottom: 50px;
     align-items: flex-start;
 }
-

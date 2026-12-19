@@ -1,12 +1,12 @@
 import { useState, useEffect,useMemo } from "react"
 import { getAllCategories } from "../../api"
 import Preloader from "../../components/preloader/Preloader"
-import CategoryList from "../../components/categoryList/CategoryList"
+import CategoryList from "../../components/categoryList/CategoryList";
+import Try from "../try/Try";
 
 function RecipePage() {
     const [catalog, setCatalog] = useState([]);
-     
-    const [page, setPage] = useState(1);
+         const [page, setPage] = useState(1);
     const perPage = 8;
     const totalPages = Math.max(1, Math.ceil(catalog.length / perPage));
     const pages = [];
@@ -21,6 +21,7 @@ function RecipePage() {
         return catalog.slice(start, start + perPage);
     }, [catalog, page, perPage]);
 
+    
 
     useEffect(() => setPage(1), [catalog.length]);
 
@@ -34,7 +35,7 @@ function RecipePage() {
     return (
         <div className="wrap">
             <div style={{ display: "flex", gap: 6, alignItems: "center" }} className="paginationCategory">
-                <button disabled={page === 1} onClick={() => setPage(page - 1)}>Prev</button>
+                <button disabled={page === 1} onClick={() => setPage(page - 1)} style={{ color: page === 1 ? 'silver' : 'black' }}>Prev</button>
 
                 {start > 1 && <button onClick={() => setPage(1)}>1</button>}
                 {start > 2 && <span>…</span>}
@@ -47,10 +48,14 @@ function RecipePage() {
                 {end < totalPages - 1 && <span>…</span>}
                 {end < totalPages && <button onClick={() => setPage(totalPages)}>{totalPages}</button>}
 
-                <button disabled={page === totalPages} onClick={() => setPage(page + 1)}>Next</button>
+                <button disabled={page === totalPages} onClick={() => setPage(page + 1)} style={{ color: page === end ? 'silver' : 'black' }}>Next</button>
             </div>
             {
-                !catalog.length ? <Preloader /> : <CategoryList catalog={pageCatalog} />}
+                !catalog.length ? (<Preloader />) :(
+                <>
+                <CategoryList catalog={pageCatalog}/>
+                <Try/>
+                </>)  }
 
         </div>
     )}
@@ -61,43 +66,3 @@ function RecipePage() {
 
 
 
-// import { useState, useEffect } from "react";
-// import { getAllCategories } from "../../api";
-// import Preloader from "../../components/preloader/Preloader";
-// import CategoryList from "../../components/categoryList/CategoryList";
-// import Main from "../main/Main";
-// import Example from "../example/Example";
-// import Blog from "../blog/Blog";
-// import CheckOut from "../check/CheckOut";
-// import Try from "../try/Try";
-// import Form from "../../components/form/Form";
-
-// function Home() {
-//     const [catalog, setCatalog] = useState([]);
-
-//     useEffect(() => {
-//         getAllCategories().then(data => {
-//             setCatalog(data.categories);
-//         })
-//     }, []);
-
-//     // console.log(catalog);
-
-
-//     return (
-
-//         <div className="wrap">
-//             <Main />
-//             {
-//                 !catalog.length ? <Preloader /> : <CategoryList catalog={catalog} />
-//             }
-//             <Example />
-//             <Blog/>
-//             <CheckOut/>
-//             <Try />
-//             <Form />
-//         </div>
-//     )
-// }
-
-// export default Home;

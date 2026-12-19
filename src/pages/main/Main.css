@@ -6,9 +6,7 @@
     padding-top:30px;
 }
 .main{
-    /* display: flex;
-    flex-direction: row; */
-   margin-left: 80px;
+    margin-left: 80px;
     height: 640px;
     margin-bottom: 162px;
  
@@ -31,7 +29,6 @@
 .main p{
     font-size: 25px;
     color: black;
-   /* background: rgb(172, 217, 238); */
     border-radius: 10px;
     opacity: 0.8;
     font-weight: bold;
